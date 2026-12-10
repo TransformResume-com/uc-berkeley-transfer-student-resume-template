@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/uc-berkeley-transfer-student-resume-template?ref=github)
 
-![UC Berkeley Transfer Student Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cba-535a-7741-95bb-b13b02c1d644/1796853700022.webp)
+![UC Berkeley Transfer Student Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cba-535a-7741-95bb-b13b02c1d644/1796853700022.webp)
 
 [Download the sample PDF](uc-berkeley-transfer-student-resume-template.pdf)
 
