@@ -10,6 +10,14 @@
 
 A clean one-page resume for community college students moving on to a four-year university, and for anyone applying for campus jobs and internships. The name and contact line are centred at the top over a thin grey line. Bold underlined section titles lead into Education, Work Experience and Skills. Each job shows the title and dates on one line, the employer and place on the next, then bullet points. Set in a clear sans-serif on US Letter.
 
+## Who this is for
+
+Students and graduates of UC Berkeley Transfer Student writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UC Berkeley Transfer Student resume template, UC Berkeley Transfer Student resume, UC Berkeley Transfer Student CV, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
